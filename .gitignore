@@ -1,0 +1,132 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+ocr_env/
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# Debug and Temporary Files
+debug_preprocessed/
+*.log
+*.tmp
+temp/
+tmp/
+
+# Test Files
+test_*.png
+test_*.jpg
+test_*.pdf
+sample_*.png
+sample_*.jpg
+sample_*.pdf
+
+# Output Files
+output/
+results/
+*.txt.bak
+
+# OS Files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# PaddleOCR Cache
+.paddleocr/
+*.pdparams
+*.pdiparams
+
+# Ollama/DeepSeek Cache
+.ollama/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Coverage Reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Flask
+instance/
+.webassets-cache
+
+# Uploaded Files
+uploads/
+uploaded_pdfs/
+
+# Large Model Files
+*.bin
+*.onnx
+*.pb
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Documentation Build
+docs/_build/
+site/
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Compiled Files
+*.pyc
+*.pyo
+*.pyd
+
+# Package Files
+*.tar.gz
+*.zip
+*.rar
+*.7z

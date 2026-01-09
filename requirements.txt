@@ -1,0 +1,7 @@
+PyMuPDF
+paddleocr
+paddlepaddle
+Pillow
+numpy
+Flask
+Werkzeug
